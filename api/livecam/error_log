@@ -1,0 +1,28 @@
+[03-Jul-2026 16:31:33 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 16:31:33 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 16:31:42 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 16:31:42 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 16:31:45 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 16:31:45 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 16:32:51 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 16:32:51 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 16:42:32 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 17:12:52 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 17:12:52 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 17:13:42 Africa/Lagos] Decart API error (400): {"error":"Invalid request body","details":[{"code":"custom","message":"Origin must be canonical with no path, query, fragment, trailing slash, default port, or mixed case (expected: https://dashboard.techlofthq.com)","path":["allowedOrigins",0]}]}
+[03-Jul-2026 17:13:42 Africa/Lagos] LiveCam token error: AI service error: Invalid request body
+[03-Jul-2026 17:14:10 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined method Decart::extractOrigin() in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php:67
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/api/livecam/token.php(65): Decart::createClientToken(120, Array)
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php on line 67
+[03-Jul-2026 17:37:59 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined method Decart::extractOrigin() in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php:67
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/api/livecam/token.php(65): Decart::createClientToken(120, Array)
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php on line 67
+[03-Jul-2026 21:08:24 Africa/Lagos] PHP Fatal error:  Uncaught Error: Call to undefined method Decart::extractOrigin() in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php:67
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/api/livecam/token.php(65): Decart::createClientToken(120, Array)
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/includes/decart.php on line 67

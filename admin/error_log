@@ -1,0 +1,56 @@
+[03-Jul-2026 07:08:50 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:09:54 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:12:00 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:12:04 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:12:07 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 65
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 66
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 68
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 69
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 70
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 76
+[03-Jul-2026 08:12:15 Africa/Lagos] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 78
+[03-Jul-2026 07:16:59 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:17:13 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 65
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 66
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 68
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 69
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  session_name(): Session name cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 70
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 76
+[03-Jul-2026 08:18:25 Africa/Lagos] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/techloft/dashboard.techlofthq.com/v2/config.php on line 78
+[03-Jul-2026 07:20:24 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 07:22:08 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_URL" in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/admin/index.php on line 3
+[03-Jul-2026 09:11:37 Africa/Lagos] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/techloft/dashboard.techlofthq.com/v2/admin/includes/admin-header.php:25) in /home/techloft/dashboard.techlofthq.com/v2/includes/helpers.php on line 22
+[03-Jul-2026 12:55:48 Africa/Lagos] PHP Fatal error:  Uncaught TypeError: ui_alert(): Argument #1 ($message) must be of type string, null given, called in /home/techloft/dashboard.techlofthq.com/v2/admin/api-keys.php on line 132 and defined in /home/techloft/dashboard.techlofthq.com/v2/includes/ui.php:61
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/admin/api-keys.php(132): ui_alert(NULL, 'success')
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/includes/ui.php on line 61

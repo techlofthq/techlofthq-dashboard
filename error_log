@@ -1,0 +1,34 @@
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:38:34 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:40:18 Africa/Lagos] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1052 Column 'is_active' in WHERE is ambiguous in /home/techloft/dashboard.techlofthq.com/v2/tutorials.php:31
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/tutorials.php(31): PDO->prepare('\r\n    SELECT t....')
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/tutorials.php on line 31
+[03-Jul-2026 07:48:47 Africa/Lagos] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1052 Column 'is_active' in WHERE is ambiguous in /home/techloft/dashboard.techlofthq.com/v2/tutorials.php:31
+Stack trace:
+#0 /home/techloft/dashboard.techlofthq.com/v2/tutorials.php(31): PDO->prepare('\r\n    SELECT t....')
+#1 {main}
+  thrown in /home/techloft/dashboard.techlofthq.com/v2/tutorials.php on line 31
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:48:55 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:49:31 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
+[03-Jul-2026 07:55:37 Africa/Lagos] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home/techloft/dashboard.techlofthq.com/v2/includes/icons.php on line 7
